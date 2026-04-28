@@ -1,0 +1,136 @@
+.section {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(45, 74, 30, 0.1);
+  color: var(--olive-green);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.heading {
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--text-primary);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.subheading {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+.emailLink {
+  color: var(--olive-green);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* FAQ */
+.faqList {
+  text-align: left;
+  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faqItem {
+  background: var(--cream);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.faqItemOpen {
+  border-color: rgba(45, 74, 30, 0.25);
+  box-shadow: var(--shadow-sm);
+}
+
+.faqQuestion {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.faqQuestion:hover {
+  color: var(--olive-green);
+}
+
+.faqIcon {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform 0.25s ease;
+}
+
+.faqIconOpen {
+  transform: rotate(180deg);
+  color: var(--olive-green);
+}
+
+.faqAnswer {
+  padding: 0 24px 20px;
+  animation: fadeUp 0.2s ease;
+}
+
+.faqAnswer p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* CTA */
+.cta {
+  display: flex;
+  justify-content: center;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--olive-green);
+  border-radius: var(--radius-full);
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 16px rgba(45, 74, 30, 0.25);
+}
+
+.ctaBtn:hover {
+  background: var(--olive-green-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45, 74, 30, 0.35);
+}

@@ -1,0 +1,210 @@
+.footer {
+  background: var(--olive-green-dark);
+  color: rgba(255,255,255,0.8);
+  padding: 72px 0 32px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Top row */
+.topRow {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 64px;
+  flex-wrap: wrap;
+}
+
+/* Brand */
+.brand {
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+  color: var(--white);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.logoIcon {
+  display: flex;
+  align-items: center;
+}
+
+.logoText {
+  margin-left: -2px;
+}
+
+.brandTagline {
+  font-size: 14px;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.newsletterLabel {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.5;
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 8px;
+}
+
+.emailInput {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.emailInput::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.emailInput:focus {
+  border-color: rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.12);
+}
+
+.subscribeBtn {
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.15);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.subscribeBtn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+/* Links grid */
+.linksGrid {
+  display: flex;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.linkGroupTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.linkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.link {
+  font-size: 14px;
+  color: rgba(255,255,255,0.55);
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: var(--white);
+}
+
+/* Bottom row */
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.copyright {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+}
+
+.legalLinks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.legalItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legalDot {
+  color: rgba(255,255,255,0.2);
+}
+
+.legalLink {
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  transition: color 0.2s ease;
+}
+
+.legalLink:hover {
+  color: rgba(255,255,255,0.7);
+}
+
+@media (max-width: 768px) {
+  .topRow {
+    gap: 48px;
+  }
+
+  .brand {
+    max-width: 100%;
+  }
+
+  .linksGrid {
+    gap: 40px;
+  }
+
+  .bottomRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
