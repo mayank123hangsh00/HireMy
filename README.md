@@ -1,5 +1,8 @@
 # Olive App Frontend Clone
 
+**Live Demo:** [https://hire-my.vercel.app/](https://hire-my.vercel.app/)
+**GitHub Repository:** [https://github.com/mayank123hangsh00/HireMy](https://github.com/mayank123hangsh00/HireMy)
+
 This project is a high-fidelity frontend clone of the [Olive App landing page](https://www.oliveapp.com/), created as part of a frontend engineering assessment.
 
 ## 🚀 Overview
